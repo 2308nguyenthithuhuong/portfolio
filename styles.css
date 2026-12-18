@@ -2,7 +2,7 @@
    Portfolio · Nguyen Thi Thu Huong
    Soft-neutral studio direction: cream paper, solid olive and terracotta
    blocks, arch-framed portrait, botanical line work. Playfair Display for
-   headings, Hanken Grotesk for text, JetBrains Mono only inside code visuals.
+   headings, Hanken Grotesk for text (also inside code visuals).
    ========================================================================== */
 
 :root {
@@ -26,7 +26,6 @@
   --on-dark-2: #CFCAB4;
   --serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
   --sans: 'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
-  --mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
   --ease: cubic-bezier(.2, .7, .2, 1);
   --nav: 76px;
   --r: 22px;
@@ -36,6 +35,7 @@
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav) + 8px); -webkit-text-size-adjust: 100%; }
 body { font-variant-numeric: lining-nums; margin: 0; background: var(--cream); color: var(--ink); font: 400 16.5px/1.65 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
 img { display: block; max-width: 100%; }
+code, pre, kbd, samp, button, input, select, textarea { font-family: var(--sans); }
 a { color: inherit; }
 svg { width: 1em; height: 1em; flex: none; }
 h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
@@ -65,7 +65,9 @@ ul, ol { padding: 0; list-style: none; }
 .nav.scrolled { box-shadow: 0 1px 0 var(--line); }
 .nav-in { height: 100%; display: flex; align-items: center; gap: 32px; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); font: 500 15px var(--sans); margin-right: auto; }
-.brand-mark { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--terra); color: #FFF8F2; font: 500 18px/1 var(--serif); }
+.brand-mark { display: grid; place-items: center; width: 26px; height: 36px; color: var(--terra); transition: color .2s, transform .25s var(--ease); }
+.brand-mark svg { width: 100%; height: 100%; overflow: visible; }
+.brand:hover .brand-mark { color: #A1522F; transform: scale(1.04); }
 .links { display: flex; gap: 34px; }
 .links a { font: 500 13px var(--sans); letter-spacing: .14em; text-transform: uppercase; text-decoration: none; color: var(--ink-2); padding: 6px 0; border-bottom: 1px solid transparent; transition: color .2s, border-color .2s; }
 .links a:hover, .links a[aria-current] { color: var(--terra); border-color: var(--terra); }
@@ -132,9 +134,8 @@ ul, ol { padding: 0; list-style: none; }
 .sec-sub { margin-top: 18px; font-size: 17.5px; color: var(--ink-2); max-width: 60ch; }
 
 /* Case studies */
-.case { display: grid; grid-template-columns: 1fr 1fr; gap: 0; background: var(--card); border-radius: var(--r); overflow: hidden; box-shadow: 0 24px 50px -38px rgba(46, 36, 32, .5); }
+.case { background: var(--card); border-radius: var(--r); overflow: hidden; box-shadow: 0 24px 50px -38px rgba(46, 36, 32, .5); }
 .case + .case { margin-top: 32px; }
-.case-flip .case-visual { order: 2; }
 .case-text { padding: 48px 52px; }
 .case-tag { font: 600 11.5px/1.4 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--terra); margin-bottom: 14px; }
 .case h3 { font: 500 clamp(24px, 2.4vw, 32px)/1.2 var(--serif); margin-bottom: 26px; }
@@ -142,42 +143,6 @@ ul, ol { padding: 0; list-style: none; }
 .cra dt { font: 600 11px/2 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--olive); }
 .cra dd { font-size: 15.5px; color: var(--ink-2); }
 .cra strong { color: var(--terra); font-weight: 600; }
-
-.case-visual { padding: 44px; display: flex; flex-direction: column; justify-content: center; gap: 18px; min-height: 360px; font-size: 13px; }
-.case-terra .case-visual { background: var(--terra); }
-.case-olive .case-visual { background: var(--olive); }
-.case-blush .case-visual { background: var(--peach); }
-
-.vc-grid { position: relative; background: var(--card); border-radius: 10px; overflow: hidden; font: 12.5px var(--mono); color: var(--ink-2); box-shadow: 0 20px 40px -20px rgba(46, 36, 32, .5); }
-.vc-head, .vc-row { display: grid; grid-template-columns: 1.2fr 1.2fr .6fr; padding: 11px 16px; }
-.vc-head { font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); background: var(--cream-2); }
-.vc-row + .vc-row { border-top: 1px solid #F0E6DD; }
-.vc-row.is-hit { background: var(--blush); color: var(--ink); }
-.vc-cross { position: absolute; left: 120px; top: 116px; width: 22px; height: 22px; transform: translate(-50%, -50%); }
-.vc-cross::before, .vc-cross::after { content: ""; position: absolute; background: var(--terra); }
-.vc-cross::before { left: 50%; top: 0; bottom: 0; width: 1.5px; transform: translateX(-50%); }
-.vc-cross::after { top: 50%; left: 0; right: 0; height: 1.5px; transform: translateY(-50%); }
-.vc-code { margin: 0; padding: 16px 18px; background: #2B211D; color: #EADFD5; border-radius: 10px; font: 12px/1.75 var(--mono); white-space: pre-wrap; }
-.vc-code b { color: #E7A98F; font-weight: 400; }
-.vc-code i { color: #C9CFA6; font-style: normal; }
-
-.v-trace { font: 12px var(--mono); color: var(--ink-2); gap: 8px; }
-.vt-head, .vt-row { display: grid; grid-template-columns: 1.3fr 1.3fr .6fr; gap: 12px; align-items: center; padding: 11px 14px; }
-.vt-head { font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--on-dark-2); padding-bottom: 4px; }
-.vt-row { background: var(--card); border-radius: 8px; }
-.pass, .fail { justify-self: start; padding: 3px 9px; border-radius: 999px; font-size: 11px; }
-.pass { background: var(--sage); color: var(--olive-deep); }
-.fail { background: var(--peach); color: var(--terra); }
-.vt-sql { margin-top: 8px; padding: 14px 16px; background: #2B211D; color: #EADFD5; border-radius: 8px; overflow-wrap: anywhere; }
-.vt-sql span { display: inline-block; margin-right: 10px; color: #E7A98F; }
-
-.term { background: #2B211D; color: #EADFD5; border-radius: 12px; padding: 0 24px 24px; font: 13px/1.9 var(--mono); box-shadow: 0 24px 44px -22px rgba(46, 36, 32, .6); }
-.vt-bar { display: flex; gap: 7px; padding: 16px 0 14px; }
-.vt-bar i { width: 10px; height: 10px; border-radius: 50%; background: #4E423C; }
-.vt-bar i:first-child { background: var(--terra-2); }
-.term .pr { color: #E7A98F; margin-right: 6px; }
-.term .dim { color: #A39589; }
-.term .ok { color: #C9CFA6; margin-right: 6px; }
 
 /* On my own time */
 .own { margin-top: 110px; }
@@ -294,7 +259,6 @@ ul, ol { padding: 0; list-style: none; }
   .own-grid { grid-template-columns: repeat(2, 1fr); }
   .tile { min-height: 0; }
   .case-text { padding: 40px; }
-  .case-visual { padding: 36px; }
   .contact-list { grid-template-columns: repeat(2, 1fr); }
 }
 
@@ -316,9 +280,6 @@ ul, ol { padding: 0; list-style: none; }
   .stats dl > div:nth-child(3) { border-left: 0; }
 
   .section { padding: 88px 0; }
-  .case { grid-template-columns: 1fr; }
-  .case-flip .case-visual { order: 0; }
-  .case-visual { min-height: 0; }
 
   .timeline > li { grid-template-columns: 1fr; gap: 10px; padding-left: 32px; }
   .timeline > li::before { left: 6px; top: 16px; }
@@ -336,6 +297,7 @@ ul, ol { padding: 0; list-style: none; }
 
 @media (max-width: 560px) {
   .wrap { width: calc(100% - 36px); }
+  .brand-mark { width: 24px; height: 33px; }
   .brand > span:last-child { font-size: 14px; }
   .hero h1 { font-size: clamp(44px, 13vw, 60px); }
   .role-line { letter-spacing: .16em; font-size: 12px; }
@@ -343,13 +305,7 @@ ul, ol { padding: 0; list-style: none; }
   .stats dl > div { padding: 0 8px; }
   .stats dd { letter-spacing: .1em; font-size: 11px; }
   .case-text { padding: 30px 24px; }
-  .case-visual { padding: 24px; }
   .cra > div { grid-template-columns: 1fr; gap: 4px; }
-  .vc-head, .vc-row { padding: 10px 12px; font-size: 11.5px; }
-  .vc-cross { display: none; }
-  .vt-head, .vt-row { grid-template-columns: 1fr 1fr; font-size: 11px; }
-  .vt-head span:nth-child(2), .vt-row span:nth-child(2) { display: none; }
-  .term { padding: 0 16px 18px; font-size: 11.5px; }
   .own-grid, .skills, .contact-list { grid-template-columns: 1fr; }
   .process { grid-template-columns: 1fr; }
   .cta { padding: 40px 24px; border-radius: 22px; }
