@@ -64,7 +64,7 @@ em { font-style: italic; color: var(--coral); font-family: var(--serif); }
 .pill { display: inline-flex; align-items: center; gap: 8px; background: var(--blush-2); color: var(--coral); font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; padding: 7px 14px; border-radius: 999px; }
 .pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--coral); }
 .hero h1 { font-family: var(--serif); font-size: clamp(42px, 5.2vw, 70px); line-height: 1.07; margin: 20px 0 18px; }
-.hero h1 em { font-family: 'Cormorant Garamond', Georgia, serif; font-style: normal; font-weight: 600; font-size: 1.08em; letter-spacing: .01em; color: var(--coral); }
+.hero h1 em { font-family: inherit; font-style: normal; font-weight: inherit; font-size: inherit; color: var(--coral); }
 .heart { width: .62em; height: .62em; color: var(--coral); vertical-align: middle; margin-left: 6px; }
 .lead { max-width: 470px; font-size: 16px; }
 .hero-btns { display: flex; align-items: center; gap: 26px; margin: 30px 0 38px; }
