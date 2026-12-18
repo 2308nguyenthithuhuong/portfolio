@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nguyen Thi Thu Huong · QA Engineer</title>
+<meta name="description" content="Portfolio of Nguyen Thi Thu Huong, ISTQB-certified QA Engineer: test design, SAT/UAT, Playwright automation and AI-assisted testing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v12M6 11l6 6 6-6M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9.2-9A5 5 0 0 1 12 6a5 5 0 0 1 9.2 5c-2.2 4.6-9.2 9-9.2 9z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></g></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M4 8h4a2 2 0 1 1 4 0h4v4a2 2 0 1 1 0 4v4h-4a2 2 0 1 0-4 0H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16zM14 6l3 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 9l2 2 4-4M8 16h8"/></g></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 10l-2 2 2 2M15 10l2 2-2 2"/></g></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></g></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M14 4c3-1 6-1 6-1s0 3-1 6l-6 6-5-5zM8 10l-3 1-2 3 4 1M14 16l-1 3-3 2-1-4M6 18l-2 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 21l5-3 5 3-1.5-7"/></g></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><path d="M6 9v9M6 6v.01M10 18v-5a3 3 0 0 1 6 0v5M10 9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-gh" viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></g></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-squiggle" viewBox="0 0 60 10"><path d="M2 6c5-5 9 3 14-1s9 3 14-1 9 3 14-1 9 3 14-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- NAV -->
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="brand" href="#home">
+      <span class="brand-mark">H</span>
+      <span class="brand-text"><b>Thu Huong</b><small>QA Engineer</small></span>
+    </a>
+    <nav class="links" id="links">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">What I Do</a>
+      <a href="#work">Projects</a>
+      <a href="#process">Process</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="#contact">Let's Talk <svg><use href="#i-arrow"/></svg></a>
+    <button class="burger" id="burger" aria-label="Open menu"><svg><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap hero-in">
+    <div class="hero-text reveal">
+      <span class="pill">QA Engineer · ISTQB® Certified</span>
+      <h1>Testing Software<br><em>Quality</em> People<br>Can Trust <svg class="heart"><use href="#i-heart"/></svg></h1>
+      <p class="lead">I turn requirements into clear test designs, find the bugs that matter, and automate the rest, with Playwright and AI-assisted testing.</p>
+      <div class="hero-btns">
+        <a class="btn btn-primary" href="#work">View My Work <svg><use href="#i-arrow"/></svg></a>
+        <a class="play" href="assets/Nguyen-Thi-Thu-Huong-CV.pdf" target="_blank" rel="noopener"><span class="play-ic"><svg><use href="#i-down"/></svg></span> Download CV</a>
+      </div>
+      <div class="trusted">
+        <small>Experience at</small>
+        <div class="logos">
+          <span class="logo-net"><img src="assets/netcompany.svg" alt="Netcompany"></span>
+          <span class="logo-txt"><b>NEXON</b> Networks</span>
+          <span class="logo-txt"><b>EXIMBANK</b></span>
+          <span class="logo-txt">testing<b>vn</b></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-art reveal">
+      <div class="blob blob-a"></div>
+      <div class="blob blob-b"></div>
+      <span class="dot dot-a"></span>
+      <div class="portrait">
+        <div class="sun"></div>
+        <img src="assets/photo.png" alt="Nguyen Thi Thu Huong">
+        <svg class="arc" viewBox="0 0 200 120"><path d="M10 110 C 60 40, 140 20, 195 10" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>
+      </div>
+      <div class="float-card fc-1"><b>2+</b><span>Years in QA</span></div>
+      <div class="float-card fc-2"><b>579</b><span>Test cases written</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="panel about reveal">
+      <div class="about-intro">
+        <span class="label">About me</span>
+        <h2>I'm Huong, a QA Engineer who turns requirements into <em>reliable</em> software.</h2>
+        <p>I moved into testing from banking, out of a real passion for IT. Banking made me meticulous; business-analysis training taught me to read requirements the way the business does. Today I test an enterprise supply-chain platform for a global pharmaceutical company at Netcompany.</p>
+        <a class="btn btn-ghost" href="#journey">More About Me <svg><use href="#i-arrow"/></svg></a>
+      </div>
+      <ul class="traits">
+        <li><span class="ic"><svg><use href="#i-target"/></svg></span><div><b>Detail Oriented</b><p>Banking taught me that small mistakes have big costs.</p></div></li>
+        <li><span class="ic"><svg><use href="#i-chat"/></svg></span><div><b>Business Minded</b><p>I read requirements like a BA and test like a user.</p></div></li>
+        <li><span class="ic"><svg><use href="#i-puzzle"/></svg></span><div><b>Problem Solver</b><p>When a UI can't be tested the usual way, I find another way.</p></div></li>
+      </ul>
+      <div class="about-art">
+        <div class="tablet"><div class="screen"><span>quality<br>is never<br>an <i>accident</i></span></div></div>
+        <div class="vase"><span></span><span></span><span></span></div>
+        <div class="cup"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="head-center reveal">
+      <span class="label">What I do</span>
+      <h2>Services</h2>
+      <svg class="squiggle"><use href="#i-squiggle"/></svg>
+    </div>
+    <div class="cards4">
+      <article class="card svc reveal"><span class="ic"><svg><use href="#i-pen"/></svg></span><h3>Test Analysis &amp; Design</h3><p>Turning user stories, change requests and design specs into Test Designs with clear test basis, data and scope.</p><a href="#process">Learn More <svg><use href="#i-arrow"/></svg></a></article>
+      <article class="card svc reveal"><span class="ic"><svg><use href="#i-check"/></svg></span><h3>SAT &amp; UAT Testing</h3><p>Detailed test cases in Azure DevOps traced to acceptance criteria, regression suites, SQL data checks and defect follow-up.</p><a href="#work">Learn More <svg><use href="#i-arrow"/></svg></a></article>
+      <article class="card svc reveal"><span class="ic"><svg><use href="#i-code"/></svg></span><h3>Test Automation</h3><p>End-to-end Playwright + TypeScript specs, including canvas-rendered grids, with results published to ADO Test Plans.</p><a href="#work">Learn More <svg><use href="#i-arrow"/></svg></a></article>
+      <article class="card svc reveal"><span class="ic"><svg><use href="#i-spark"/></svg></span><h3>AI-Assisted Testing</h3><p>Claude Code skills that draft Test Designs and test cases from requirements and push them to Azure DevOps.</p><a href="#work">Learn More <svg><use href="#i-arrow"/></svg></a></article>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="section" id="work">
+  <div class="wrap">
+    <div class="head-row reveal">
+      <div><span class="label">Featured projects</span><h2>Selected <em>Work</em></h2></div>
+      <button class="btn btn-ghost" id="toggleWork">View All Projects <svg><use href="#i-arrow"/></svg></button>
+    </div>
+    <div class="cards4 work">
+      <!-- 1 -->
+      <article class="card proj reveal">
+        <div class="shot g1">
+          <div class="mock-window">
+            <div class="mw-bar"><i></i><i></i><i></i><span>Test Plans</span></div>
+            <div class="mw-table">
+              <div class="row h"><span>ID</span><span>Test case</span><span>State</span></div>
+              <div class="row"><span>TC-01</span><span>Create order · positive</span><span class="ok">Pass</span></div>
+              <div class="row"><span>TC-02</span><span>Boundary: qty = 0</span><span class="ok">Pass</span></div>
+              <div class="row"><span>TC-03</span><span>Role cannot edit</span><span class="bad">Fail</span></div>
+              <div class="row"><span>TC-04</span><span>Regression · link</span><span class="ok">Pass</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="proj-body"><div><h3>SCOT</h3><p>Enterprise QA · Supply Chain</p></div><a class="go" href="#d-scot" data-open="d-scot" aria-label="Details"><svg><use href="#i-arrow"/></svg></a></div>
+        <div class="proj-more" id="d-scot">Supply Chain Operations Tower for a global pharma client, integrated with SAP S/4HANA. 579 test cases and 227 defects across 10 releases; I created the team's Test Design template and the Functional Knowledge Base.</div>
+      </article>
+      <!-- 2 -->
+      <article class="card proj reveal">
+        <div class="shot g2">
+          <div class="mock-code">
+            <p><i class="k">test</i>(<i class="s">'filter grid by status'</i>, <i class="k">async</i> () =&gt; {</p>
+            <p>&nbsp;&nbsp;<i class="k">await</i> grid.<i class="f">filter</i>(<i class="s">'Status'</i>, <i class="s">'Open'</i>);</p>
+            <p>&nbsp;&nbsp;<i class="k">await</i> grid.<i class="f">clickRow</i>(<i class="n">3</i>);</p>
+            <p>&nbsp;&nbsp;<i class="k">await</i> <i class="f">expect</i>(panel).<i class="f">toContain</i>(…);</p>
+            <p>});</p>
+            <div class="canvas-grid"><span></span><span></span><span class="sel"></span><span></span></div>
+          </div>
+        </div>
+        <div class="proj-body"><div><h3>Canvas E2E</h3><p>Playwright · TypeScript</p></div><a class="go" href="#d-e2e" data-open="d-e2e" aria-label="Details"><svg><use href="#i-arrow"/></svg></a></div>
+        <div class="proj-more" id="d-e2e">51 specs for grids drawn on an HTML canvas, where normal locators find nothing: grid data read from the feed, rows picked by pixel position, results published to ADO step by step.</div>
+      </article>
+      <!-- 3 -->
+      <article class="card proj reveal">
+        <div class="shot g3">
+          <div class="mock-term">
+            <p><i class="s">&gt;</i> create test design for CR 12345</p>
+            <p class="dim">reading work item · AC · docs…</p>
+            <p class="dim">checking knowledge base…</p>
+            <p><i class="ok">✓</i> Test Design drafted</p>
+            <p><i class="ok">✓</i> 12 test cases → Azure DevOps</p>
+            <span class="cursor"></span>
+          </div>
+        </div>
+        <div class="proj-body"><div><h3>AI QA Skills</h3><p>Claude Code · REST API</p></div><a class="go" href="#d-ai" data-open="d-ai" aria-label="Details"><svg><use href="#i-arrow"/></svg></a></div>
+        <div class="proj-more" id="d-ai">Reusable skills that draft Test Designs, generate SAT/UAT test cases, create test tasks and suites, and push test cases to Azure DevOps. A human reviews every output.</div>
+      </article>
+      <!-- 4 -->
+      <article class="card proj reveal">
+        <div class="shot g4">
+          <div class="mock-quiz">
+            <div class="q-top"><span>Mock exam 7</span><span class="timer">01:42:10</span></div>
+            <p class="q">Which technique best covers combinations of business rules?</p>
+            <div class="opt">A. Boundary value analysis</div>
+            <div class="opt on">B. Decision table testing</div>
+            <div class="opt">C. Error guessing</div>
+          </div>
+        </div>
+        <div class="proj-body"><div><h3>CTAL-TA Practice</h3><p>Web app · Self-study</p></div><a class="go" href="https://ctalta.vercel.app" target="_blank" rel="noopener" aria-label="Open live demo"><svg><use href="#i-arrow"/></svg></a></div>
+      </article>
+      <!-- extra -->
+      <article class="card proj extra reveal">
+        <div class="shot g2">
+          <div class="mock-lessons">
+            <div class="ls on">Module 7 · Canvas grids <b>✓</b></div>
+            <div class="ls on">Module 8 · Waiting right <b>✓</b></div>
+            <div class="ls">Module 9 · Details panel</div>
+            <div class="bar"><span style="width:62%"></span></div>
+            <small>120 / 194 exercises</small>
+          </div>
+        </div>
+        <div class="proj-body"><div><h3>Learn Automation</h3><p>Learning platform</p></div><a class="go" href="https://learnautomationforcanvas.vercel.app" target="_blank" rel="noopener" aria-label="Open live demo"><svg><use href="#i-arrow"/></svg></a></div>
+      </article>
+      <article class="card proj extra reveal">
+        <div class="shot g1">
+          <div class="mock-bug">
+            <span class="sev">High</span>
+            <b>Leave request saved with end date before start date</b>
+            <p>Steps · Expected · Actual · Evidence</p>
+            <div class="tags"><span>Jira</span><span>OrangeHRM</span></div>
+          </div>
+        </div>
+        <div class="proj-body"><div><h3>Mock Projects</h3><p>OrangeHRM · API · SQL</p></div><a class="go" href="#d-mock" data-open="d-mock" aria-label="Details"><svg><use href="#i-arrow"/></svg></a></div>
+        <div class="proj-more" id="d-mock">OrangeHRM, Student Management and Hogodoc at TESTING VN: test design techniques, exploratory testing, Jira bug reports, SQL Server queries and Postman API tests.</div>
+      </article>
+      <article class="card proj extra reveal">
+        <div class="shot g3">
+          <div class="mock-wire">
+            <div class="wf-phone"><i></i><i></i><i class="big"></i><i></i></div>
+            <div class="wf-notes"><span>BRD</span><span>SRS</span><span>Figma</span></div>
+          </div>
+        </div>
+        <div class="proj-body"><div><h3>Yostructor</h3><p>Business Analysis</p></div><a class="go" href="https://www.figma.com/design/ybb97gUK687dt2VgNysNMt/Sketch?node-id=0-1" target="_blank" rel="noopener" aria-label="Open Figma"><svg><use href="#i-arrow"/></svg></a></div>
+      </article>
+      <article class="card proj extra reveal">
+        <div class="shot g4">
+          <div class="mock-case">
+            <b>Case study</b>
+            <p><i>Problem</i> Rows are pixels, locators find nothing.</p>
+            <p><i>Approach</i> Read the data feed, click by coordinates.</p>
+            <p><i>Result</i> 51 stable specs.</p>
+          </div>
+        </div>
+        <div class="proj-body"><div><h3>Case Study</h3><p>Testing a grid you can't "see"</p></div><a class="go" href="#d-case" data-open="d-case" aria-label="Details"><svg><use href="#i-arrow"/></svg></a></div>
+        <div class="proj-more" id="d-case">The grid is drawn on a canvas. I read its data from the app's feed instead of the screen, picked rows by computing their pixel position and confirmed each action in the HTML details panel, polling for real state instead of fixed sleeps.</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section" id="process">
+  <div class="wrap">
+    <div class="process reveal">
+      <div class="process-head">
+        <span class="label light">My process</span>
+        <h2>From requirement<br>to release</h2>
+        <svg class="squiggle light"><use href="#i-squiggle"/></svg>
+      </div>
+      <ol class="steps">
+        <li><span class="ic"><svg><use href="#i-bulb"/></svg></span><b>1. Analyze</b><p>Read AC, comments and design specs; find the business rules.</p></li>
+        <li><span class="ic"><svg><use href="#i-pen"/></svg></span><b>2. Design</b><p>Test Design and test cases traced to every requirement.</p></li>
+        <li><span class="ic"><svg><use href="#i-layout"/></svg></span><b>3. Execute</b><p>Run, verify data with SQL, report and re-test defects.</p></li>
+        <li><span class="ic"><svg><use href="#i-rocket"/></svg></span><b>4. Automate</b><p>Playwright specs and AI skills for the repetitive parts.</p></li>
+      </ol>
+      <div class="process-sun"><div class="ps-blob"></div><div class="ps-sun"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section class="section" id="journey">
+  <div class="wrap journey-in">
+    <div class="journey-main">
+      <div class="reveal"><span class="label">Career journey</span><h2>Where I've <em>Grown</em></h2></div>
+      <div class="stats reveal">
+        <div><b>579</b><span>test cases</span></div>
+        <div><b>227</b><span>defects logged</span></div>
+        <div><b>10</b><span>releases</span></div>
+        <div><b>51</b><span>automated specs</span></div>
+      </div>
+      <div class="cards3">
+        <article class="card job reveal">
+          <div class="job-top"><img src="assets/netcompany.svg" alt="Netcompany" class="job-logo"><span class="when">Oct 2024 – Now</span></div>
+          <p>"Test Designs, SAT/UAT test cases, Playwright automation and AI-assisted testing on an enterprise supply-chain platform for a global pharma client."</p>
+          <div class="who"><span class="av">QA</span><div><b>QA Engineer</b><small>SCOT project</small></div></div>
+        </article>
+        <article class="card job reveal">
+          <div class="job-top"><span class="job-name">TESTING VN</span><span class="when">2024</span></div>
+          <p>"Tester trainee: test design techniques, exploratory testing, Jira bug reports, SQL Server and Postman API tests on three mock projects."</p>
+          <div class="who"><span class="av">TR</span><div><b>Tester Trainee</b><small>May – Sep 2024</small></div></div>
+        </article>
+        <article class="card job reveal">
+          <div class="job-top"><span class="job-name">Nexon Networks</span><span class="when">2024</span></div>
+          <p>"Analyzed requirements, wrote and ran test cases, and reported and verified bugs on Jira. Before that: BA training and banking at Eximbank."</p>
+          <div class="who"><span class="av">QA</span><div><b>Quality Assurance</b><small>Feb – May 2024</small></div></div>
+        </article>
+      </div>
+      <div class="certs reveal">
+        <span><svg><use href="#i-award"/></svg> ISTQB® CTFL</span>
+        <span><svg><use href="#i-award"/></svg> CTAL-TA · in preparation</span>
+        <a href="https://codeinplace.stanford.edu/cip4/certificate/dbg87u" target="_blank" rel="noopener"><svg><use href="#i-award"/></svg> Stanford Code in Place</a>
+        <a href="https://university.atlassian.com/student/award/2Rsi8kHFbrBxGgT6qnW7syxk" target="_blank" rel="noopener"><svg><use href="#i-award"/></svg> Jira Fundamentals</a>
+        <a href="https://university.atlassian.com/student/award/ohfQERmsXFtSs8vRr4xhMJLS" target="_blank" rel="noopener"><svg><use href="#i-award"/></svg> Confluence Fundamentals</a>
+        <span><svg><use href="#i-globe"/></svg> TOEIC 750 · Japanese N5</span>
+      </div>
+    </div>
+    <div class="sunset reveal" aria-hidden="true">
+      <div class="ss-sun"></div>
+      <div class="ss-sea"><i></i><i></i><i></i></div>
+      <div class="palm"><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="panel contact reveal">
+      <div class="contact-intro">
+        <span class="label">Let's work together</span>
+        <h2>Have a <em>role</em><br>in mind?</h2>
+        <p>I'd love to hear about your team, your product and how I can help it ship with confidence.</p>
+      </div>
+      <div class="contact-info">
+        <a href="mailto:2308nguyenthithuhuong@gmail.com"><svg><use href="#i-mail"/></svg> 2308nguyenthithuhuong@gmail.com</a>
+        <a href="tel:+84907123285"><svg><use href="#i-phone"/></svg> +84 90 712 3285</a>
+        <span><svg><use href="#i-pin"/></svg> Ho Chi Minh City, Viet Nam</span>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/huong41/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
+          <a href="https://github.com/2308nguyenthithuhuong" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-gh"/></svg></a>
+          <a href="https://www.facebook.com/ga.tay.37" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+          <a href="assets/Nguyen-Thi-Thu-Huong-CV.pdf" target="_blank" rel="noopener" aria-label="CV"><svg><use href="#i-down"/></svg></a>
+        </div>
+      </div>
+      <form class="form" id="form">
+        <div class="two"><input name="name" placeholder="Name" required><input name="email" type="email" placeholder="Email" required></div>
+        <textarea name="msg" placeholder="Your Message" rows="4" required></textarea>
+        <button class="btn btn-primary" type="submit">Send Message <svg><use href="#i-arrow"/></svg></button>
+      </form>
+      <div class="plant" aria-hidden="true"><div class="pot"></div><span class="lf a"></span><span class="lf b"></span><span class="lf c"></span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#home"><span class="brand-mark">H</span><span class="brand-text"><b>Thu Huong</b><small>QA Engineer</small></span></a>
+    <nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">What I Do</a><a href="#work">Projects</a><a href="#process">Process</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav>
+    <small>© 2026 Nguyen Thi Thu Huong. All rights reserved.</small>
+  </div>
+</footer>
+
+<a class="to-top" href="#home" aria-label="Back to top"><svg><use href="#i-up"/></svg></a>
+
+<script src="script.js"></script>
+</body>
+</html>
