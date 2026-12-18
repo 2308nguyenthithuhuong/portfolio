@@ -2,7 +2,8 @@
 
 One-page portfolio site (HTML + CSS + vanilla JS, no build step).
 
+- Live: https://2308nguyenthithuhuong.github.io/portfolio/
 - Open `index.html` in a browser to view it locally.
-- Sections: Home · About · What I Do · Projects · Process · Journey · Contact (the top menu scrolls to each one).
-- Assets live in `assets/` (photo, CV PDF, Netcompany logo).
-- Deploy: any static host works (GitHub Pages, Vercel). Publish the repository root.
+- Sections: Selected work · Experience · Skills · About · Contact.
+- Assets live in `assets/` (portrait, CV PDF).
+- Deployed with GitHub Pages from the `main` branch root.
