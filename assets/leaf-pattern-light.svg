@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+<defs><style>g.p{fill:none;stroke:#F4ECE2;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round} .f{fill:#F4ECE2;stroke:none}</style>
+<path id="Lo" d="M0 0C16-13 46-15 70 0C46 15 16 13 0 0Z"/>
+<g id="L"><use href="#Lo"/><path d="M2 0H64M16 0l9-8.5M28 0l9-9.5M40 0l9-9M52 0l7-6"/></g>
+<g id="Lh"><path class="f" d="M0 0C16-13 46-15 70 0Z"/><use href="#Lo"/><path d="M2 0H64M16 0l9 8.5M28 0l9 9.5M40 0l9 9M52 0l7 6"/></g>
+<path id="S" class="f" d="M0 0C8-7.5 24-8.5 36 0C24 8.5 8 7.5 0 0Z"/>
+<g id="sprig"><path d="M0 0C4-40 2-90 -6-150"/>
+ <use href="#S" transform="translate(1 -22) rotate(-55)"/><use href="#S" transform="translate(2 -38) rotate(-125)"/>
+ <use href="#S" transform="translate(2 -58) rotate(-50)"/><use href="#S" transform="translate(2 -76) rotate(-130)"/>
+ <use href="#S" transform="translate(0 -96) rotate(-55)"/><use href="#S" transform="translate(-1 -112) rotate(-128)"/>
+ <use href="#S" transform="translate(-4 -130) rotate(-70)"/><use href="#S" transform="translate(-5 -138) rotate(-115)"/>
+ <use href="#S" transform="translate(-6 -150) rotate(-92) scale(.9)"/></g>
+<g id="branch"><path d="M0 0C6-50 4-110 -8-170"/>
+ <use href="#L" transform="translate(2 -30) rotate(-40) scale(.62)"/><use href="#L" transform="translate(3 -55) rotate(-140) scale(.62)"/>
+ <use href="#L" transform="translate(3 -85) rotate(-38) scale(.6)"/><use href="#L" transform="translate(2 -112) rotate(-142) scale(.6)"/>
+ <use href="#L" transform="translate(-2 -140) rotate(-45) scale(.56)"/><use href="#L" transform="translate(-8 -168) rotate(-100) scale(.5)"/></g>
+<g id="berry"><path d="M0 0C-4-24-10-48-14-68M0 0C1-28 1-54 0-80M0 0C5-22 10-44 14-64"/>
+ <circle class="f" cx="-14" cy="-68" r="3.6"/><circle class="f" cx="0" cy="-80" r="3.6"/><circle class="f" cx="14" cy="-64" r="3.6"/></g>
+<g id="pair"><path d="M0 0C2-14 4-26 8-36"/><use href="#Lh" transform="translate(8 -36) rotate(-60) scale(.72)"/><use href="#L" transform="translate(4 -18) rotate(-150) scale(.62)"/></g>
+</defs>
+<g class="p" opacity="0.08">
+<use href="#sprig" transform="translate(-440 -290) rotate(-25) scale(1.35)"/>
+<use href="#sprig" transform="translate(-440 190) rotate(-25) scale(1.35)"/>
+<use href="#sprig" transform="translate(-440 670) rotate(-25) scale(1.35)"/>
+<use href="#sprig" transform="translate(40 -290) rotate(-25) scale(1.35)"/>
+<use href="#sprig" transform="translate(40 190) rotate(-25) scale(1.35)"/>
+<use href="#sprig" transform="translate(40 670) rotate(-25) scale(1.35)"/>
+<use href="#sprig" transform="translate(520 -290) rotate(-25) scale(1.35)"/>
+<use href="#sprig" transform="translate(520 190) rotate(-25) scale(1.35)"/>
+<use href="#sprig" transform="translate(520 670) rotate(-25) scale(1.35)"/>
+<use href="#branch" transform="translate(-305 -245) rotate(18) scale(1.3)"/>
+<use href="#branch" transform="translate(-305 235) rotate(18) scale(1.3)"/>
+<use href="#branch" transform="translate(-305 715) rotate(18) scale(1.3)"/>
+<use href="#branch" transform="translate(175 -245) rotate(18) scale(1.3)"/>
+<use href="#branch" transform="translate(175 235) rotate(18) scale(1.3)"/>
+<use href="#branch" transform="translate(175 715) rotate(18) scale(1.3)"/>
+<use href="#branch" transform="translate(655 -245) rotate(18) scale(1.3)"/>
+<use href="#branch" transform="translate(655 235) rotate(18) scale(1.3)"/>
+<use href="#branch" transform="translate(655 715) rotate(18) scale(1.3)"/>
+<use href="#berry" transform="translate(-360 -385) rotate(15) scale(1.3)"/>
+<use href="#berry" transform="translate(-360 95) rotate(15) scale(1.3)"/>
+<use href="#berry" transform="translate(-360 575) rotate(15) scale(1.3)"/>
+<use href="#berry" transform="translate(120 -385) rotate(15) scale(1.3)"/>
+<use href="#berry" transform="translate(120 95) rotate(15) scale(1.3)"/>
+<use href="#berry" transform="translate(120 575) rotate(15) scale(1.3)"/>
+<use href="#berry" transform="translate(600 -385) rotate(15) scale(1.3)"/>
+<use href="#berry" transform="translate(600 95) rotate(15) scale(1.3)"/>
+<use href="#berry" transform="translate(600 575) rotate(15) scale(1.3)"/>
+<use href="#pair" transform="translate(-180 -375) rotate(28) scale(1.6)"/>
+<use href="#pair" transform="translate(-180 105) rotate(28) scale(1.6)"/>
+<use href="#pair" transform="translate(-180 585) rotate(28) scale(1.6)"/>
+<use href="#pair" transform="translate(300 -375) rotate(28) scale(1.6)"/>
+<use href="#pair" transform="translate(300 105) rotate(28) scale(1.6)"/>
+<use href="#pair" transform="translate(300 585) rotate(28) scale(1.6)"/>
+<use href="#pair" transform="translate(780 -375) rotate(28) scale(1.6)"/>
+<use href="#pair" transform="translate(780 105) rotate(28) scale(1.6)"/>
+<use href="#pair" transform="translate(780 585) rotate(28) scale(1.6)"/>
+<use href="#Lh" transform="translate(-265 -460) rotate(160) scale(1.4)"/>
+<use href="#Lh" transform="translate(-265 20) rotate(160) scale(1.4)"/>
+<use href="#Lh" transform="translate(-265 500) rotate(160) scale(1.4)"/>
+<use href="#Lh" transform="translate(215 -460) rotate(160) scale(1.4)"/>
+<use href="#Lh" transform="translate(215 20) rotate(160) scale(1.4)"/>
+<use href="#Lh" transform="translate(215 500) rotate(160) scale(1.4)"/>
+<use href="#Lh" transform="translate(695 -460) rotate(160) scale(1.4)"/>
+<use href="#Lh" transform="translate(695 20) rotate(160) scale(1.4)"/>
+<use href="#Lh" transform="translate(695 500) rotate(160) scale(1.4)"/>
+<use href="#L" transform="translate(-150 -230) rotate(-50) scale(1.3)"/>
+<use href="#L" transform="translate(-150 250) rotate(-50) scale(1.3)"/>
+<use href="#L" transform="translate(-150 730) rotate(-50) scale(1.3)"/>
+<use href="#L" transform="translate(330 -230) rotate(-50) scale(1.3)"/>
+<use href="#L" transform="translate(330 250) rotate(-50) scale(1.3)"/>
+<use href="#L" transform="translate(330 730) rotate(-50) scale(1.3)"/>
+<use href="#L" transform="translate(810 -230) rotate(-50) scale(1.3)"/>
+<use href="#L" transform="translate(810 250) rotate(-50) scale(1.3)"/>
+<use href="#L" transform="translate(810 730) rotate(-50) scale(1.3)"/>
+<use href="#sprig" transform="translate(-80 -180) rotate(32) scale(1.3)"/>
+<use href="#sprig" transform="translate(-80 300) rotate(32) scale(1.3)"/>
+<use href="#sprig" transform="translate(-80 780) rotate(32) scale(1.3)"/>
+<use href="#sprig" transform="translate(400 -180) rotate(32) scale(1.3)"/>
+<use href="#sprig" transform="translate(400 300) rotate(32) scale(1.3)"/>
+<use href="#sprig" transform="translate(400 780) rotate(32) scale(1.3)"/>
+<use href="#sprig" transform="translate(880 -180) rotate(32) scale(1.3)"/>
+<use href="#sprig" transform="translate(880 300) rotate(32) scale(1.3)"/>
+<use href="#sprig" transform="translate(880 780) rotate(32) scale(1.3)"/>
+<use href="#berry" transform="translate(-180 -85) rotate(-18) scale(1.25)"/>
+<use href="#berry" transform="translate(-180 395) rotate(-18) scale(1.25)"/>
+<use href="#berry" transform="translate(-180 875) rotate(-18) scale(1.25)"/>
+<use href="#berry" transform="translate(300 -85) rotate(-18) scale(1.25)"/>
+<use href="#berry" transform="translate(300 395) rotate(-18) scale(1.25)"/>
+<use href="#berry" transform="translate(300 875) rotate(-18) scale(1.25)"/>
+<use href="#berry" transform="translate(780 -85) rotate(-18) scale(1.25)"/>
+<use href="#berry" transform="translate(780 395) rotate(-18) scale(1.25)"/>
+<use href="#berry" transform="translate(780 875) rotate(-18) scale(1.25)"/>
+<use href="#pair" transform="translate(-385 -50) rotate(-35) scale(1.6)"/>
+<use href="#pair" transform="translate(-385 430) rotate(-35) scale(1.6)"/>
+<use href="#pair" transform="translate(-385 910) rotate(-35) scale(1.6)"/>
+<use href="#pair" transform="translate(95 -50) rotate(-35) scale(1.6)"/>
+<use href="#pair" transform="translate(95 430) rotate(-35) scale(1.6)"/>
+<use href="#pair" transform="translate(95 910) rotate(-35) scale(1.6)"/>
+<use href="#pair" transform="translate(575 -50) rotate(-35) scale(1.6)"/>
+<use href="#pair" transform="translate(575 430) rotate(-35) scale(1.6)"/>
+<use href="#pair" transform="translate(575 910) rotate(-35) scale(1.6)"/>
+<use href="#Lh" transform="translate(-240 -150) rotate(115) scale(1.3)"/>
+<use href="#Lh" transform="translate(-240 330) rotate(115) scale(1.3)"/>
+<use href="#Lh" transform="translate(-240 810) rotate(115) scale(1.3)"/>
+<use href="#Lh" transform="translate(240 -150) rotate(115) scale(1.3)"/>
+<use href="#Lh" transform="translate(240 330) rotate(115) scale(1.3)"/>
+<use href="#Lh" transform="translate(240 810) rotate(115) scale(1.3)"/>
+<use href="#Lh" transform="translate(720 -150) rotate(115) scale(1.3)"/>
+<use href="#Lh" transform="translate(720 330) rotate(115) scale(1.3)"/>
+<use href="#Lh" transform="translate(720 810) rotate(115) scale(1.3)"/>
+<use href="#L" transform="translate(-40 -350) rotate(210) scale(1.25)"/>
+<use href="#L" transform="translate(-40 130) rotate(210) scale(1.25)"/>
+<use href="#L" transform="translate(-40 610) rotate(210) scale(1.25)"/>
+<use href="#L" transform="translate(440 -350) rotate(210) scale(1.25)"/>
+<use href="#L" transform="translate(440 130) rotate(210) scale(1.25)"/>
+<use href="#L" transform="translate(440 610) rotate(210) scale(1.25)"/>
+<use href="#L" transform="translate(920 -350) rotate(210) scale(1.25)"/>
+<use href="#L" transform="translate(920 130) rotate(210) scale(1.25)"/>
+<use href="#L" transform="translate(920 610) rotate(210) scale(1.25)"/>
+<use href="#L" transform="translate(-470 -120) rotate(-110) scale(1.2)"/>
+<use href="#L" transform="translate(-470 360) rotate(-110) scale(1.2)"/>
+<use href="#L" transform="translate(-470 840) rotate(-110) scale(1.2)"/>
+<use href="#L" transform="translate(10 -120) rotate(-110) scale(1.2)"/>
+<use href="#L" transform="translate(10 360) rotate(-110) scale(1.2)"/>
+<use href="#L" transform="translate(10 840) rotate(-110) scale(1.2)"/>
+<use href="#L" transform="translate(490 -120) rotate(-110) scale(1.2)"/>
+<use href="#L" transform="translate(490 360) rotate(-110) scale(1.2)"/>
+<use href="#L" transform="translate(490 840) rotate(-110) scale(1.2)"/>
+<use href="#branch" transform="translate(-10 -10) rotate(-20) scale(1.2)"/>
+<use href="#branch" transform="translate(-10 470) rotate(-20) scale(1.2)"/>
+<use href="#branch" transform="translate(-10 950) rotate(-20) scale(1.2)"/>
+<use href="#branch" transform="translate(470 -10) rotate(-20) scale(1.2)"/>
+<use href="#branch" transform="translate(470 470) rotate(-20) scale(1.2)"/>
+<use href="#branch" transform="translate(470 950) rotate(-20) scale(1.2)"/>
+<use href="#branch" transform="translate(950 -10) rotate(-20) scale(1.2)"/>
+<use href="#branch" transform="translate(950 470) rotate(-20) scale(1.2)"/>
+<use href="#branch" transform="translate(950 950) rotate(-20) scale(1.2)"/>
+<use href="#Lh" transform="translate(-330 -180) rotate(200) scale(1.1)"/>
+<use href="#Lh" transform="translate(-330 300) rotate(200) scale(1.1)"/>
+<use href="#Lh" transform="translate(-330 780) rotate(200) scale(1.1)"/>
+<use href="#Lh" transform="translate(150 -180) rotate(200) scale(1.1)"/>
+<use href="#Lh" transform="translate(150 300) rotate(200) scale(1.1)"/>
+<use href="#Lh" transform="translate(150 780) rotate(200) scale(1.1)"/>
+<use href="#Lh" transform="translate(630 -180) rotate(200) scale(1.1)"/>
+<use href="#Lh" transform="translate(630 300) rotate(200) scale(1.1)"/>
+<use href="#Lh" transform="translate(630 780) rotate(200) scale(1.1)"/>
+<use href="#S" transform="translate(-100 -280) rotate(30) scale(1.6)"/>
+<use href="#S" transform="translate(-100 200) rotate(30) scale(1.6)"/>
+<use href="#S" transform="translate(-100 680) rotate(30) scale(1.6)"/>
+<use href="#S" transform="translate(380 -280) rotate(30) scale(1.6)"/>
+<use href="#S" transform="translate(380 200) rotate(30) scale(1.6)"/>
+<use href="#S" transform="translate(380 680) rotate(30) scale(1.6)"/>
+<use href="#S" transform="translate(860 -280) rotate(30) scale(1.6)"/>
+<use href="#S" transform="translate(860 200) rotate(30) scale(1.6)"/>
+<use href="#S" transform="translate(860 680) rotate(30) scale(1.6)"/>
+<use href="#S" transform="translate(-420 -210) rotate(150) scale(1.5)"/>
+<use href="#S" transform="translate(-420 270) rotate(150) scale(1.5)"/>
+<use href="#S" transform="translate(-420 750) rotate(150) scale(1.5)"/>
+<use href="#S" transform="translate(60 -210) rotate(150) scale(1.5)"/>
+<use href="#S" transform="translate(60 270) rotate(150) scale(1.5)"/>
+<use href="#S" transform="translate(60 750) rotate(150) scale(1.5)"/>
+<use href="#S" transform="translate(540 -210) rotate(150) scale(1.5)"/>
+<use href="#S" transform="translate(540 270) rotate(150) scale(1.5)"/>
+<use href="#S" transform="translate(540 750) rotate(150) scale(1.5)"/>
+</g></svg>
