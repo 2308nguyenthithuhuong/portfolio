@@ -5,8 +5,12 @@ const burger = document.getElementById('burger');
 const links = [...menu.querySelectorAll('a')];
 const sections = links.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
 
+const toTop = document.getElementById('toTop');
 const onScroll = () => {
   nav.classList.toggle('scrolled', scrollY > 8);
+  const past = scrollY > innerHeight * 0.6;
+  toTop.classList.toggle('show', past);
+  toTop.tabIndex = past ? 0 : -1;
   const mid = scrollY + innerHeight * 0.4;
   let current = null;
   for (const s of sections) if (s.offsetTop <= mid) current = s;
