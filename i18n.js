@@ -25,7 +25,6 @@ const VI = {
  "st4": "Playwright spec đã thêm",
  "stnote": "Dự án hiện tại ở Netcompany, từ tháng 10/2024 đến tháng 12/2026. Số liệu đếm từ lịch sử Azure DevOps và Git của nhóm.",
  "w.eye": "01 · Dự án tiêu biểu",
- "w.h2": "Ba phần việc trong dự án hiện tại",
  "ctx": "Bối cảnh",
  "app": "Cách làm",
  "res": "Kết quả",
