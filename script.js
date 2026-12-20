@@ -27,7 +27,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
 const setMenu = (open) => {
   document.body.classList.toggle('menu-open', open);
   burger.setAttribute('aria-expanded', String(open));
-  burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  burger.setAttribute('aria-label', t(open ? 'menu.close' : 'menu.open'));
 };
 burger.addEventListener('click', () => setMenu(!document.body.classList.contains('menu-open')));
 links.forEach((a) => a.addEventListener('click', () => setMenu(false)));
@@ -36,6 +36,9 @@ addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
 const copy = document.getElementById('copyMail');
 copy.addEventListener('click', async () => {
   const label = copy.querySelector('span');
-  try { await navigator.clipboard.writeText(copy.dataset.copy); label.textContent = 'Copied'; } catch { label.textContent = 'Press Ctrl+C'; }
-  setTimeout(() => { label.textContent = 'Copy'; }, 1800);
+  try { await navigator.clipboard.writeText(copy.dataset.copy); label.textContent = t('copied'); } catch { label.textContent = t('ctrlc'); }
+  setTimeout(() => { label.textContent = t('copy'); }, 1800);
 });
+
+document.addEventListener('langchange', () => setMenu(document.body.classList.contains('menu-open')));
+setMenu(false);

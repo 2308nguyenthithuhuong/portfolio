@@ -50,19 +50,20 @@
   </symbol>
 </svg>
 
-<a class="skip" href="#main">Skip to content</a>
+<a data-i18n="skip" class="skip" href="#main">Skip to content</a>
 
 <header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="#top" aria-label="Back to top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 84 116" width="26" height="36"><use href="#brand-logo"/></svg></span><span>Nguyen Thi Thu Huong</span></a>
-    <nav class="links" id="links" aria-label="Sections">
-      <a href="#work">Work</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+    <a class="brand" href="#top" aria-label="Back to top" data-i18n-attr="aria-label:aria.top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 84 116" width="26" height="36"><use href="#brand-logo"/></svg></span><span data-i18n="brand">Nguyen Thi Thu Huong</span></a>
+    <nav class="links" id="links" aria-label="Sections" data-i18n-attr="aria-label:aria.sections">
+      <a data-i18n="nav.work" href="#work">Work</a>
+      <a data-i18n="nav.exp" href="#experience">Experience</a>
+      <a data-i18n="nav.skills" href="#skills">Skills</a>
+      <a data-i18n="nav.about" href="#about">About</a>
+      <a data-i18n="nav.contact" href="#contact">Contact</a>
     </nav>
-    <a class="nav-cta" href="#contact">Let’s talk <svg><use href="#i-arrow"/></svg></a>
+    <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:aria.lang"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="vi" aria-pressed="false">VI</button></div>
+    <a class="nav-cta" href="#contact"><span data-i18n="nav.talk">Let’s talk</span> <svg><use href="#i-arrow"/></svg></a>
     <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span></button>
   </div>
 </header>
@@ -74,20 +75,20 @@
   <svg class="leaf leaf-hero" aria-hidden="true"><use href="#leaf"/></svg>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow reveal">Hello, I’m</p>
-      <h1 class="reveal"><span class="h1-a">Nguyen Thi</span><span class="h1-b">Thu Huong</span></h1>
+      <p data-i18n="hello" class="eyebrow reveal">Hello, I’m</p>
+      <h1 class="reveal"><span data-i18n="h1a" class="h1-a">Nguyen Thi</span><span data-i18n="h1b" class="h1-b">Thu Huong</span></h1>
       <p class="role-line reveal">QA Engineer <i></i> Netcompany</p>
-      <p class="tagline reveal">I turn requirements into tests a team can trust.</p>
-      <p class="lead reveal">ISTQB-certified tester on an enterprise supply-chain platform for a global pharmaceutical client. I write the test designs, run SAT and UAT, check the data with SQL, automate canvas-rendered grids with Playwright, and build AI skills that take the repetitive part out of writing tests.</p>
+      <p data-i18n="tagline" class="tagline reveal">I turn requirements into tests a team can trust.</p>
+      <p data-i18n="lead" class="lead reveal">ISTQB-certified tester on an enterprise supply-chain platform for a global pharmaceutical client. I write the test designs, run SAT and UAT, check the data with SQL, automate canvas-rendered grids with Playwright, and build AI skills that take the repetitive part out of writing tests.</p>
       <div class="hero-actions reveal">
-        <a class="btn btn-terra" href="#work">See selected work <svg><use href="#i-arrow"/></svg></a>
-        <a class="btn btn-ghost" href="assets/Nguyen-Thi-Thu-Huong-CV.pdf" target="_blank" rel="noopener">Download CV <svg><use href="#i-down"/></svg></a>
+        <a class="btn btn-terra" href="#work"><span data-i18n="hero.cta">See selected work</span> <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="assets/Nguyen-Thi-Thu-Huong-CV.pdf" target="_blank" rel="noopener"><span data-i18n="hero.cv">Download CV</span> <svg><use href="#i-down"/></svg></a>
       </div>
     </div>
     <div class="hero-art reveal">
       <div class="arch-bg" aria-hidden="true"></div>
       <figure class="portrait">
-        <img src="assets/me-portrait.jpg" alt="Portrait of Nguyen Thi Thu Huong" width="900" height="1281">
+        <img src="assets/me-portrait.jpg" alt="Portrait of Nguyen Thi Thu Huong" data-i18n-attr="alt:alt.portrait" width="900" height="1281">
       </figure>
       <div class="seal" aria-label="ISTQB Certified Tester, Foundation Level">
         <svg viewBox="0 0 120 120" aria-hidden="true">
@@ -96,20 +97,20 @@
         </svg>
         <span><svg><use href="#i-check"/></svg></span>
       </div>
-      <p class="based"><span>Based in</span>Ho Chi Minh City <svg><use href="#i-pin"/></svg></p>
+      <p class="based"><span data-i18n="based">Based in</span><i data-i18n="city">Ho Chi Minh City</i> <svg><use href="#i-pin"/></svg></p>
     </div>
   </div>
 
   <div class="wrap">
     <div class="stats reveal">
       <dl>
-        <div><span class="stat-ic"><svg><use href="#i-list"/></svg></span><dt>579</dt><dd>Test cases written</dd></div>
-        <div><span class="stat-ic"><svg><use href="#i-bug"/></svg></span><dt>227</dt><dd>Defects reported</dd></div>
-        <div><span class="stat-ic"><svg><use href="#i-layers"/></svg></span><dt>10</dt><dd>Releases tested</dd></div>
-        <div><span class="stat-ic"><svg><use href="#i-code"/></svg></span><dt>51</dt><dd>Playwright specs added</dd></div>
+        <div><span class="stat-ic"><svg><use href="#i-list"/></svg></span><dt>579</dt><dd data-i18n="st1">Test cases written</dd></div>
+        <div><span class="stat-ic"><svg><use href="#i-bug"/></svg></span><dt>227</dt><dd data-i18n="st2">Defects reported</dd></div>
+        <div><span class="stat-ic"><svg><use href="#i-layers"/></svg></span><dt>10</dt><dd data-i18n="st3">Releases tested</dd></div>
+        <div><span class="stat-ic"><svg><use href="#i-code"/></svg></span><dt>51</dt><dd data-i18n="st4">Playwright specs added</dd></div>
       </dl>
     </div>
-    <p class="stats-note reveal">Current project at Netcompany, October 2024 to December 2026. Counted from the team’s Azure DevOps and Git history.</p>
+    <p data-i18n="stnote" class="stats-note reveal">Current project at Netcompany, October 2024 to December 2026. Counted from the team’s Azure DevOps and Git history.</p>
   </div>
 </section>
 
@@ -117,75 +118,75 @@
 <section class="section" id="work">
   <div class="wrap">
     <header class="sec-head reveal">
-      <p class="eyebrow">01 · Selected work</p>
-      <h2>Three pieces of my current project</h2>
+      <p data-i18n="w.eye" class="eyebrow">01 · Selected work</p>
+      <h2 data-i18n="w.h2">Three pieces of my current project</h2>
     </header>
 
     <article class="case case-terra reveal">
       <div class="case-text">
-        <p class="case-tag">Test automation · Playwright · TypeScript</p>
-        <h3>Testing a grid you can’t select</h3>
+        <p data-i18n="c1.tag" class="case-tag">Test automation · Playwright · TypeScript</p>
+        <h3 data-i18n="c1.h">Testing a grid you can’t select</h3>
         <dl class="cra">
-          <div><dt>Context</dt><dd>The platform’s main grids are drawn on an HTML canvas. Rows are pixels, so the usual locators find nothing to click or read.</dd></div>
-          <div><dt>Approach</dt><dd>Read the grid’s data from the app’s own feed instead of the screen, work out each row’s pixel position, and confirm every action in the HTML details panel. Wait on real state, never on fixed sleeps, and publish the results to Azure DevOps.</dd></div>
-          <div><dt>Result</dt><dd><strong>51 specs</strong> added to the team’s end-to-end suite, with results published per test step.</dd></div>
+          <div><dt data-i18n="ctx">Context</dt><dd data-i18n="c1.ctx">The platform’s main grids are drawn on an HTML canvas. Rows are pixels, so the usual locators find nothing to click or read.</dd></div>
+          <div><dt data-i18n="app">Approach</dt><dd data-i18n="c1.app">Read the grid’s data from the app’s own feed instead of the screen, work out each row’s pixel position, and confirm every action in the HTML details panel. Wait on real state, never on fixed sleeps, and publish the results to Azure DevOps.</dd></div>
+          <div><dt data-i18n="res">Result</dt><dd data-i18n="c1.res"><strong>51 specs</strong> added to the team’s end-to-end suite, with results published per test step.</dd></div>
         </dl>
       </div>
     </article>
 
     <article class="case case-olive reveal">
       <div class="case-text">
-        <p class="case-tag">Test design · SAT &amp; UAT · SQL</p>
-        <h3>Ten releases of an enterprise supply-chain platform</h3>
+        <p data-i18n="c2.tag" class="case-tag">Test design · SAT &amp; UAT · SQL</p>
+        <h3 data-i18n="c2.h">Ten releases of an enterprise supply-chain platform</h3>
         <dl class="cra">
-          <div><dt>Context</dt><dd>An operations platform for a global pharmaceutical company, integrated with SAP S/4HANA. Every user story and change request needs tests the business can sign off.</dd></div>
-          <div><dt>Approach</dt><dd>Test Designs from acceptance criteria, comments and design specs; detailed SAT and business-facing UAT cases traced to each requirement in Azure DevOps; SQL to verify the data behind the screen; regression suites per release.</dd></div>
-          <div><dt>Result</dt><dd><strong>579 test cases</strong> and <strong>227 defects</strong> across 10 releases. I also wrote the team’s Test Design template and its Functional Knowledge Base.</dd></div>
+          <div><dt data-i18n="ctx">Context</dt><dd data-i18n="c2.ctx">An operations platform for a global pharmaceutical company, integrated with SAP S/4HANA. Every user story and change request needs tests the business can sign off.</dd></div>
+          <div><dt data-i18n="app">Approach</dt><dd data-i18n="c2.app">Test Designs from acceptance criteria, comments and design specs; detailed SAT and business-facing UAT cases traced to each requirement in Azure DevOps; SQL to verify the data behind the screen; regression suites per release.</dd></div>
+          <div><dt data-i18n="res">Result</dt><dd data-i18n="c2.res"><strong>579 test cases</strong> and <strong>227 defects</strong> across 10 releases. I also wrote the team’s Test Design template and its Functional Knowledge Base.</dd></div>
         </dl>
       </div>
     </article>
 
     <article class="case case-blush reveal">
       <div class="case-text">
-        <p class="case-tag">AI-assisted testing · Claude Code · REST API</p>
-        <h3>Skills that draft the first version of a test</h3>
+        <p data-i18n="c3.tag" class="case-tag">AI-assisted testing · Claude Code · REST API</p>
+        <h3 data-i18n="c3.h">Skills that draft the first version of a test</h3>
         <dl class="cra">
-          <div><dt>Context</dt><dd>Writing Test Designs and test cases by hand is slow and repetitive, and the same structure is rebuilt for every work item.</dd></div>
-          <div><dt>Approach</dt><dd>Reusable Claude Code skills that read the work item, its acceptance criteria and linked documents, then draft the Test Design, generate SAT and UAT cases, create the test tasks and suites, and push the cases to Azure DevOps.</dd></div>
-          <div><dt>Result</dt><dd>Skills used for drafting test designs and test cases on the project. A person reviews every output before it is used.</dd></div>
+          <div><dt data-i18n="ctx">Context</dt><dd data-i18n="c3.ctx">Writing Test Designs and test cases by hand is slow and repetitive, and the same structure is rebuilt for every work item.</dd></div>
+          <div><dt data-i18n="app">Approach</dt><dd data-i18n="c3.app">Reusable Claude Code skills that read the work item, its acceptance criteria and linked documents, then draft the Test Design, generate SAT and UAT cases, create the test tasks and suites, and push the cases to Azure DevOps.</dd></div>
+          <div><dt data-i18n="res">Result</dt><dd data-i18n="c3.res">Skills used for drafting test designs and test cases on the project. A person reviews every output before it is used.</dd></div>
         </dl>
       </div>
     </article>
 
     <div class="own reveal">
       <header class="own-head">
-        <p class="eyebrow">On my own time</p>
-        <h2>Things I build and study outside work</h2>
+        <p data-i18n="own.eye" class="eyebrow">On my own time</p>
+        <h2 data-i18n="own.h2">Things I build and study outside work</h2>
       </header>
       <div class="own-grid">
         <article class="tile t-blush">
           <span class="tile-ic"><svg><use href="#i-code"/></svg></span>
           <h3>Learn Automation</h3>
-          <p>A learning platform I built: 194 exercises from a first TypeScript variable to Playwright tests on a canvas app, with code that runs in the browser and errors explained in Vietnamese.</p>
-          <a class="tile-go" href="https://learnautomationforcanvas.vercel.app" target="_blank" rel="noopener" aria-label="Learn Automation live demo"><svg><use href="#i-arrow"/></svg></a>
+          <p data-i18n="p1">A learning platform I built: 194 exercises from a first TypeScript variable to Playwright tests on a canvas app, with code that runs in the browser and errors explained in Vietnamese.</p>
+          <a class="tile-go" href="https://learnautomationforcanvas.vercel.app" target="_blank" rel="noopener" aria-label="Learn Automation live demo" data-i18n-attr="aria-label:aria.p1"><svg><use href="#i-arrow"/></svg></a>
         </article>
         <article class="tile t-sage">
           <span class="tile-ic"><svg><use href="#i-book"/></svg></span>
           <h3>CTAL-TA Practice</h3>
-          <p>A mock-exam web app I use to prepare for ISTQB Advanced Level Test Analyst.</p>
-          <a class="tile-go" href="https://ctalta.vercel.app" target="_blank" rel="noopener" aria-label="CTAL-TA Practice live demo"><svg><use href="#i-arrow"/></svg></a>
+          <p data-i18n="p2">A mock-exam web app I use to prepare for ISTQB Advanced Level Test Analyst.</p>
+          <a class="tile-go" href="https://ctalta.vercel.app" target="_blank" rel="noopener" aria-label="CTAL-TA Practice live demo" data-i18n-attr="aria-label:aria.p2"><svg><use href="#i-arrow"/></svg></a>
         </article>
         <article class="tile t-peach">
           <span class="tile-ic"><svg><use href="#i-folder"/></svg></span>
-          <h3>Mock projects at TESTING VN</h3>
-          <p>OrangeHRM, Student Management and Hogodoc: test design techniques, exploratory testing, Jira bug reports, SQL Server queries and Postman API tests.</p>
+          <h3 data-i18n="p3.h">Mock projects at TESTING VN</h3>
+          <p data-i18n="p3">OrangeHRM, Student Management and Hogodoc: test design techniques, exploratory testing, Jira bug reports, SQL Server queries and Postman API tests.</p>
           <span class="tile-year">2024</span>
         </article>
         <article class="tile t-stone">
           <span class="tile-ic"><svg><use href="#i-frame"/></svg></span>
           <h3>Yostructor</h3>
-          <p>A business-analysis project: BRD, SRS and wireframes in Figma.</p>
-          <a class="tile-go" href="https://www.figma.com/design/ybb97gUK687dt2VgNysNMt/Sketch?node-id=0-1" target="_blank" rel="noopener" aria-label="Yostructor in Figma"><svg><use href="#i-arrow"/></svg></a>
+          <p data-i18n="p4">A business-analysis project: BRD, SRS and wireframes in Figma.</p>
+          <a class="tile-go" href="https://www.figma.com/design/ybb97gUK687dt2VgNysNMt/Sketch?node-id=0-1" target="_blank" rel="noopener" aria-label="Yostructor in Figma" data-i18n-attr="aria-label:aria.p4"><svg><use href="#i-arrow"/></svg></a>
         </article>
       </div>
     </div>
@@ -197,51 +198,51 @@
   <svg class="leaf leaf-exp" aria-hidden="true"><use href="#leaf"/></svg>
   <div class="wrap">
     <header class="sec-head reveal">
-      <p class="eyebrow">02 · Experience</p>
+      <p data-i18n="x.eye" class="eyebrow">02 · Experience</p>
     </header>
     <ol class="timeline">
       <li class="reveal">
-        <p class="when">Oct 2024 — Present</p>
+        <p data-i18n="x1.when" class="when">Oct 2024 — Present</p>
         <div class="role">
           <h3>QA Engineer</h3>
           <p class="org">Netcompany</p>
-          <p class="role-sum">Enterprise supply-chain platform for a global pharmaceutical client.</p>
+          <p data-i18n="x1.sum" class="role-sum">Enterprise supply-chain platform for a global pharmaceutical client.</p>
           <ul>
-            <li>Write Test Designs and SAT/UAT test cases for user stories and change requests, traced to acceptance criteria in Azure DevOps.</li>
-            <li>Verify data with SQL, report defects and re-test fixes across 10 releases.</li>
-            <li>Automate end-to-end tests in Playwright and TypeScript, including canvas-rendered grids.</li>
-            <li>Built AI skills for drafting test designs and test cases; wrote the team’s Test Design template and Functional Knowledge Base.</li>
+            <li data-i18n="x1.b1">Write Test Designs and SAT/UAT test cases for user stories and change requests, traced to acceptance criteria in Azure DevOps.</li>
+            <li data-i18n="x1.b2">Verify data with SQL, report defects and re-test fixes across 10 releases.</li>
+            <li data-i18n="x1.b3">Automate end-to-end tests in Playwright and TypeScript, including canvas-rendered grids.</li>
+            <li data-i18n="x1.b4">Built AI skills for drafting test designs and test cases; wrote the team’s Test Design template and Functional Knowledge Base.</li>
           </ul>
         </div>
       </li>
       <li class="reveal">
-        <p class="when">May — Sep 2024</p>
+        <p data-i18n="x2.when" class="when">May — Sep 2024</p>
         <div class="role">
-          <h3>Tester Trainee</h3>
+          <h3 data-i18n="x2.h">Tester Trainee</h3>
           <p class="org">TESTING VN</p>
           <ul>
-            <li>Three mock projects: test design techniques, exploratory testing and Jira bug reports.</li>
-            <li>SQL Server queries and Postman API tests.</li>
+            <li data-i18n="x2.b1">Three mock projects: test design techniques, exploratory testing and Jira bug reports.</li>
+            <li data-i18n="x2.b2">SQL Server queries and Postman API tests.</li>
           </ul>
         </div>
       </li>
       <li class="reveal">
-        <p class="when">Feb — May 2024</p>
+        <p data-i18n="x3.when" class="when">Feb — May 2024</p>
         <div class="role">
-          <h3>Quality Assurance</h3>
+          <h3 data-i18n="x3.h">Quality Assurance</h3>
           <p class="org">Nexon Networks</p>
           <ul>
-            <li>Analysed requirements, wrote and ran test cases, reported and verified bugs on Jira.</li>
+            <li data-i18n="x3.b1">Analysed requirements, wrote and ran test cases, reported and verified bugs on Jira.</li>
           </ul>
         </div>
       </li>
       <li class="reveal">
-        <p class="when">Before 2024</p>
+        <p data-i18n="x4.when" class="when">Before 2024</p>
         <div class="role">
-          <h3>Banking, then business analysis</h3>
+          <h3 data-i18n="x4.h">Banking, then business analysis</h3>
           <p class="org">Eximbank</p>
           <ul>
-            <li>Banking taught me that small mistakes have large costs; business-analysis training taught me to read requirements the way the business does.</li>
+            <li data-i18n="x4.b1">Banking taught me that small mistakes have large costs; business-analysis training taught me to read requirements the way the business does.</li>
           </ul>
         </div>
       </li>
@@ -253,22 +254,22 @@
 <section class="section" id="skills">
   <div class="wrap">
     <header class="sec-head reveal">
-      <p class="eyebrow">03 · Skills &amp; certifications</p>
-      <h2>What I use day to day</h2>
+      <p data-i18n="s.eye" class="eyebrow">03 · Skills &amp; certifications</p>
+      <h2 data-i18n="s.h2">What I use day to day</h2>
     </header>
     <div class="skills reveal">
-      <div class="skill"><span class="skill-ic"><svg><use href="#i-list"/></svg></span><h3>Testing</h3><p>Test analysis &amp; design · Test design techniques · SAT &amp; UAT · Regression suites · Exploratory testing · Defect reporting &amp; re-testing · Traceability to acceptance criteria</p></div>
-      <div class="skill"><span class="skill-ic"><svg><use href="#i-code"/></svg></span><h3>Automation</h3><p>Playwright · TypeScript · Canvas-rendered UI · API testing with Postman · Publishing results to Azure DevOps Test Plans</p></div>
-      <div class="skill"><span class="skill-ic"><svg><use href="#i-db"/></svg></span><h3>Data</h3><p>SQL · SQL Server · Verifying the data behind the UI</p></div>
-      <div class="skill"><span class="skill-ic"><svg><use href="#i-cog"/></svg></span><h3>Tools</h3><p>Azure DevOps · Jira · Confluence · Claude Code · Figma</p></div>
-      <div class="skill"><span class="skill-ic"><svg><use href="#i-search"/></svg></span><h3>Analysis</h3><p>Reading BRD, SRS and design specs · Business rules · Wireframes</p></div>
-      <div class="skill"><span class="skill-ic"><svg><use href="#i-chat"/></svg></span><h3>Languages</h3><p>Vietnamese (native) · English, TOEIC 750 · Japanese, N5</p></div>
+      <div class="skill"><span class="skill-ic"><svg><use href="#i-list"/></svg></span><h3 data-i18n="s1.h">Testing</h3><p data-i18n="s1">Test analysis &amp; design · Test design techniques · SAT &amp; UAT · Regression suites · Exploratory testing · Defect reporting &amp; re-testing · Traceability to acceptance criteria</p></div>
+      <div class="skill"><span class="skill-ic"><svg><use href="#i-code"/></svg></span><h3 data-i18n="s2.h">Automation</h3><p data-i18n="s2">Playwright · TypeScript · Canvas-rendered UI · API testing with Postman · Publishing results to Azure DevOps Test Plans</p></div>
+      <div class="skill"><span class="skill-ic"><svg><use href="#i-db"/></svg></span><h3 data-i18n="s3.h">Data</h3><p data-i18n="s3">SQL · SQL Server · Verifying the data behind the UI</p></div>
+      <div class="skill"><span class="skill-ic"><svg><use href="#i-cog"/></svg></span><h3 data-i18n="s4.h">Tools</h3><p>Azure DevOps · Jira · Confluence · Claude Code · Figma</p></div>
+      <div class="skill"><span class="skill-ic"><svg><use href="#i-search"/></svg></span><h3 data-i18n="s5.h">Analysis</h3><p data-i18n="s5">Reading BRD, SRS and design specs · Business rules · Wireframes</p></div>
+      <div class="skill"><span class="skill-ic"><svg><use href="#i-chat"/></svg></span><h3 data-i18n="s6.h">Languages</h3><p data-i18n="s6">Vietnamese (native) · English, TOEIC 750 · Japanese, N5</p></div>
     </div>
     <div class="certs reveal">
-      <h3 class="certs-title"><svg><use href="#i-badge"/></svg> Certifications</h3>
+      <h3 class="certs-title"><svg><use href="#i-badge"/></svg> <span data-i18n="certs">Certifications</span></h3>
       <ul>
         <li><span class="cert-mark"><svg><use href="#i-check"/></svg></span><div><b>ISTQB® Certified Tester Foundation Level</b><small>CTFL</small></div></li>
-        <li><span class="cert-mark pending"></span><div><b>ISTQB® Advanced Level Test Analyst</b><small>In preparation</small></div></li>
+        <li><span class="cert-mark pending"></span><div><b>ISTQB® Advanced Level Test Analyst</b><small data-i18n="prep">In preparation</small></div></li>
         <li><span class="cert-mark"><svg><use href="#i-check"/></svg></span><div><a href="https://codeinplace.stanford.edu/cip4/certificate/dbg87u" target="_blank" rel="noopener">Stanford Code in Place <svg><use href="#i-out"/></svg></a><small>Stanford University</small></div></li>
         <li><span class="cert-mark"><svg><use href="#i-check"/></svg></span><div><a href="https://university.atlassian.com/student/award/2Rsi8kHFbrBxGgT6qnW7syxk" target="_blank" rel="noopener">Jira Fundamentals <svg><use href="#i-out"/></svg></a><small>Atlassian University</small></div></li>
         <li><span class="cert-mark"><svg><use href="#i-check"/></svg></span><div><a href="https://university.atlassian.com/student/award/ohfQERmsXFtSs8vRr4xhMJLS" target="_blank" rel="noopener">Confluence Fundamentals <svg><use href="#i-out"/></svg></a><small>Atlassian University</small></div></li>
@@ -281,15 +282,15 @@
 <section class="section band-blush" id="about">
   <div class="wrap">
     <header class="sec-head reveal">
-      <p class="eyebrow">04 · About</p>
-      <h2>How I work</h2>
-      <p class="sec-sub">I came to testing from banking, out of a real interest in how software is built. I read a requirement the way the business reads it, then test it the way a user will meet it.</p>
+      <p data-i18n="a.eye" class="eyebrow">04 · About</p>
+      <h2 data-i18n="a.h2">How I work</h2>
+      <p data-i18n="a.sub" class="sec-sub">I came to testing from banking, out of a real interest in how software is built. I read a requirement the way the business reads it, then test it the way a user will meet it.</p>
     </header>
     <ol class="process reveal">
-      <li><span class="p-ic"><svg><use href="#i-search"/></svg></span><b>01</b><h3>Analyse</h3><p>Acceptance criteria, comments and design specs, until the business rules are clear.</p></li>
-      <li><span class="p-ic"><svg><use href="#i-pen"/></svg></span><b>02</b><h3>Design</h3><p>A Test Design and test cases, each traced back to a requirement.</p></li>
-      <li><span class="p-ic"><svg><use href="#i-play"/></svg></span><b>03</b><h3>Execute</h3><p>Run, check the data with SQL, report and re-test defects.</p></li>
-      <li><span class="p-ic"><svg><use href="#i-cog"/></svg></span><b>04</b><h3>Automate</h3><p>Playwright specs and AI skills for the parts that repeat.</p></li>
+      <li><span class="p-ic"><svg><use href="#i-search"/></svg></span><b>01</b><h3 data-i18n="pr1.h">Analyse</h3><p data-i18n="pr1">Acceptance criteria, comments and design specs, until the business rules are clear.</p></li>
+      <li><span class="p-ic"><svg><use href="#i-pen"/></svg></span><b>02</b><h3 data-i18n="pr2.h">Design</h3><p data-i18n="pr2">A Test Design and test cases, each traced back to a requirement.</p></li>
+      <li><span class="p-ic"><svg><use href="#i-play"/></svg></span><b>03</b><h3 data-i18n="pr3.h">Execute</h3><p data-i18n="pr3">Run, check the data with SQL, report and re-test defects.</p></li>
+      <li><span class="p-ic"><svg><use href="#i-cog"/></svg></span><b>04</b><h3 data-i18n="pr4.h">Automate</h3><p data-i18n="pr4">Playwright specs and AI skills for the parts that repeat.</p></li>
     </ol>
   </div>
 </section>
@@ -300,33 +301,34 @@
     <div class="cta reveal">
       <svg class="leaf leaf-cta" aria-hidden="true"><use href="#leaf"/></svg>
       <div class="cta-copy">
-        <p class="eyebrow">05 · Contact</p>
-        <h2>Hiring for QA?</h2>
-        <p>I would like to hear about your team and your product.</p>
+        <p data-i18n="c.eye" class="eyebrow">05 · Contact</p>
+        <h2 data-i18n="c.h2">Hiring for QA?</h2>
+        <p data-i18n="c.p">I would like to hear about your team and your product.</p>
       </div>
       <div class="cta-actions">
         <a class="mail" href="mailto:2308nguyenthithuhuong@gmail.com">2308nguyenthithuhuong@gmail.com</a>
         <div class="cta-btns">
-          <a class="btn btn-terra" href="mailto:2308nguyenthithuhuong@gmail.com">Email me <svg><use href="#i-arrow"/></svg></a>
-          <button class="copy" id="copyMail" type="button" data-copy="2308nguyenthithuhuong@gmail.com"><svg><use href="#i-copy"/></svg><span>Copy</span></button>
+          <a class="btn btn-terra" href="mailto:2308nguyenthithuhuong@gmail.com"><span data-i18n="c.email">Email me</span> <svg><use href="#i-arrow"/></svg></a>
+          <button class="copy" id="copyMail" type="button" data-copy="2308nguyenthithuhuong@gmail.com"><svg><use href="#i-copy"/></svg><span data-i18n="copy">Copy</span></button>
         </div>
       </div>
     </div>
     <ul class="contact-list reveal">
-      <li><span class="c-ic"><svg><use href="#i-phone"/></svg></span><div><small>Phone</small><a href="tel:+84907123285">+84 90 712 3285</a></div></li>
+      <li><span class="c-ic"><svg><use href="#i-phone"/></svg></span><div><small data-i18n="phone">Phone</small><a href="tel:+84907123285">+84 90 712 3285</a></div></li>
       <li><span class="c-ic"><svg><use href="#i-in"/></svg></span><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/huong41/" target="_blank" rel="noopener">in/huong41</a></div></li>
       <li><span class="c-ic"><svg><use href="#i-gh"/></svg></span><div><small>GitHub</small><a href="https://github.com/2308nguyenthithuhuong" target="_blank" rel="noopener">2308nguyenthithuhuong</a></div></li>
-      <li><span class="c-ic"><svg><use href="#i-down"/></svg></span><div><small>CV</small><a href="assets/Nguyen-Thi-Thu-Huong-CV.pdf" target="_blank" rel="noopener">Download PDF</a></div></li>
+      <li><span class="c-ic"><svg><use href="#i-down"/></svg></span><div><small>CV</small><a data-i18n="pdf" href="assets/Nguyen-Thi-Thu-Huong-CV.pdf" target="_blank" rel="noopener">Download PDF</a></div></li>
     </ul>
   </div>
   <footer class="wrap foot">
-    <span>© 2026 Nguyen Thi Thu Huong</span>
-    <a href="#top">Back to top ↑</a>
+    <span data-i18n="foot">© 2026 Nguyen Thi Thu Huong</span>
+    <a data-i18n="top" href="#top">Back to top ↑</a>
   </footer>
 </section>
 
 </main>
 
+<script src="i18n.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
