@@ -42,3 +42,40 @@ copy.addEventListener('click', async () => {
 
 document.addEventListener('langchange', () => setMenu(document.body.classList.contains('menu-open')));
 setMenu(false);
+
+// Project cards: open the details of the clicked card in a dialog.
+const modal = document.getElementById('projectModal');
+if (modal && typeof modal.showModal === 'function') {
+  const mImg = modal.querySelector('.pmodal-media img');
+  const mTitle = modal.querySelector('#pmodalTitle');
+  const mRole = modal.querySelector('.pcard-role');
+  const mContent = modal.querySelector('.pmodal-content');
+  let opener = null;
+
+  document.querySelectorAll('.pcard').forEach((card) => {
+    const btn = card.querySelector('.pcard-open');
+    btn.addEventListener('click', () => {
+      const img = card.querySelector('.pcard-media img');
+      mImg.src = img.currentSrc || img.src;
+      mImg.alt = img.alt;
+      mTitle.textContent = card.querySelector('h3').textContent;
+      mRole.replaceChildren(...[...card.querySelector('.pcard-role').childNodes].map((n) => n.cloneNode(true)));
+      mContent.replaceChildren(...[...card.querySelector('.pcard-detail').childNodes].map((n) => n.cloneNode(true)));
+      opener = btn;
+      document.body.classList.add('modal-open');
+      modal.showModal();
+      modal.scrollTop = 0;
+    });
+  });
+
+  modal.querySelector('.pmodal-close').addEventListener('click', () => modal.close());
+  // Click on the dark backdrop (outside the dialog box) closes it.
+  modal.addEventListener('click', (e) => {
+    const r = modal.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) modal.close();
+  });
+  modal.addEventListener('close', () => {
+    document.body.classList.remove('modal-open');
+    if (opener) opener.focus();
+  });
+}
