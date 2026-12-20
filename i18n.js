@@ -108,7 +108,6 @@ const VI = {
  "phone": "Điện thoại",
  "pdf": "Tải PDF",
  "foot": "© 2026 Nguyễn Thị Thu Hương",
- "top": "Lên đầu trang ↑",
  "aria.top": "Lên đầu trang",
  "aria.sections": "Các mục",
  "alt.portrait": "Ảnh chân dung Nguyễn Thị Thu Hương",
