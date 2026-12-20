@@ -432,3 +432,26 @@ body.modal-open { overflow: hidden; }
 .bug-bubble { --tail: 50%; position: absolute; left: 0; top: 0; max-width: 220px; padding: 7px 12px; border-radius: 12px; background: var(--card); color: var(--ink); font: 500 13px/1.35 var(--sans); white-space: nowrap; box-shadow: 0 8px 20px -8px rgba(46, 36, 32, .35), 0 0 0 1px var(--line); opacity: 0; transition: opacity .25s; pointer-events: none; }
 .bug-bubble::after { content: ""; position: absolute; left: var(--tail); bottom: -5px; width: 10px; height: 10px; background: var(--card); transform: translateX(-50%) rotate(45deg); box-shadow: 1px 1px 0 var(--line); }
 .bug-bubble.show { opacity: 1; }
+
+/* Peeking tiger mascot: shows at the top of the page, hides once you scroll (script.js) */
+.mascot { position: fixed; right: 0; bottom: 0; z-index: 45; display: block; width: 170px; height: 170px; text-decoration: none; transition: opacity .5s var(--ease), transform .5s var(--ease), visibility .5s; -webkit-tap-highlight-color: transparent; }
+.mascot.away { opacity: 0; visibility: hidden; pointer-events: none; transform: translate(60px, 90px) scale(.75); }
+/* Like the duck: the tiger leans out of the corner at 45°, its body tucked off-screen. */
+.mascot-body { position: absolute; right: -85px; bottom: 0; width: 170px; transform: rotate(-45deg) translateY(30px); transform-origin: 50% 100%; pointer-events: none; }
+.mascot-tiger { pointer-events: auto; display: block; width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 8px 10px rgba(46, 36, 32, .22)); transform-origin: 50% 100%; animation: tiger-bob 3.2s ease-in-out infinite; transition: transform .3s var(--ease); }
+.mascot:hover .mascot-tiger, .mascot:focus-visible .mascot-tiger { animation-play-state: paused; transform: scale(1.05); }
+@keyframes tiger-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+.mt-ear { transform-box: fill-box; transform-origin: 50% 90%; animation: tiger-ear 5s ease-in-out infinite; }
+.mt-ear-r { animation-delay: .25s; }
+@keyframes tiger-ear { 0%, 88%, 100% { transform: rotate(0); } 92% { transform: rotate(-12deg); } 96% { transform: rotate(6deg); } }
+.mascot-bubble { position: absolute; left: -8px; top: 14px; z-index: 1; display: inline-flex; align-items: center; padding: 7px 13px; border-radius: 12px; background: var(--card); color: var(--ink); font: 600 12.5px/1.2 var(--sans); white-space: nowrap; box-shadow: 0 10px 22px -10px rgba(46, 36, 32, .4), 0 0 0 1px var(--line); transition: background .3s, color .3s, transform .3s var(--ease), box-shadow .3s; pointer-events: none; }
+.mascot-bubble::after { content: ""; position: absolute; left: 70%; bottom: -5px; width: 10px; height: 10px; background: inherit; transform: rotate(45deg); box-shadow: 1px 1px 0 var(--line); transition: background .3s; }
+.mb-hover { display: none; align-items: center; gap: 6px; }
+.mb-hover svg { width: 13px; height: 13px; fill: #F5C431; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .3)); }
+.mascot:hover .mascot-bubble, .mascot:focus-visible .mascot-bubble { background: var(--terra); color: #FFF8F2; transform: translateY(-4px) scale(1.05); box-shadow: 0 12px 24px -10px rgba(182, 95, 62, .7); }
+.mascot:hover .mascot-bubble::after, .mascot:focus-visible .mascot-bubble::after { box-shadow: none; }
+.mascot:hover .mb-idle, .mascot:focus-visible .mb-idle { display: none; }
+.mascot:hover .mb-hover, .mascot:focus-visible .mb-hover { display: inline-flex; }
+.mascot:focus-visible { outline: none; }
+.mascot:focus-visible .mascot-tiger { outline: 2px solid var(--terra); outline-offset: 2px; border-radius: 40%; }
+@media (max-width: 560px) { .mascot { width: 124px; height: 124px; } .mascot-body { width: 124px; right: -62px; transform: rotate(-45deg) translateY(22px); } .mascot-bubble { left: -30px; top: 0; font-size: 11.5px; } }

@@ -1,6 +1,9 @@
 // English lives in the HTML; this file holds the Vietnamese strings and the EN/VI switch.
 const VI = {
  "nav.talk": "Kết nối",
+ "mascot.hi": "Grừ! Chào bạn 👋",
+ "mascot.hire": "Tuyển tôi nhé!",
+ "mascot.aria": "Chào hỏi: đến phần Liên hệ",
  "hero.cta": "Xem dự án tiêu biểu",
  "hero.cv": "Tải CV",
  "c.email": "Gửi email",

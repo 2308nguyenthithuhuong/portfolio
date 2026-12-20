@@ -109,3 +109,16 @@ if (modal && typeof modal.showModal === 'function') {
   }, { threshold: 0.4 });
   io.observe(document.querySelector('.stats'));
 })();
+
+// Tiger mascot: peeks from the corner at the top of the page, slips away once you scroll.
+(() => {
+  const mascot = document.getElementById('mascot');
+  if (!mascot) return;
+  const update = () => {
+    const away = window.scrollY > 60;
+    mascot.classList.toggle('away', away);
+    mascot.tabIndex = away ? -1 : 0;
+  };
+  update();
+  addEventListener('scroll', update, { passive: true });
+})();
