@@ -29,11 +29,12 @@
   --ease: cubic-bezier(.2, .7, .2, 1);
   --nav: 76px;
   --r: 22px;
+  --side: max(0px, calc(50% - 640px)); /* pattern lives only in the side margins outside the 1200px content column */
 }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav) + 8px); -webkit-text-size-adjust: 100%; }
-body { font-variant-numeric: lining-nums; margin: 0; background: var(--cream) url(assets/leaf-pattern.svg) 0 0 / 480px 480px; color: var(--ink); font: 400 16.5px/1.65 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+body { font-variant-numeric: lining-nums; margin: 0; background: linear-gradient(90deg, transparent var(--side), var(--cream) calc(var(--side) + 40px), var(--cream) calc(100% - var(--side) - 40px), transparent calc(100% - var(--side))), url(assets/leaf-pattern.svg) 0 0 / 480px 480px, var(--cream); color: var(--ink); font: 400 16.5px/1.65 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
 img { display: block; max-width: 100%; }
 code, pre, kbd, samp, button, input, select, textarea { font-family: var(--sans); }
 a { color: inherit; }
@@ -217,7 +218,7 @@ body.modal-open { overflow: hidden; }
 .tile-year { display: inline-flex; align-items: center; height: 46px; padding: 0 16px; border-radius: 999px; background: var(--card); font: 600 12px var(--sans); letter-spacing: .12em; }
 
 /* Experience band */
-.band-olive { background: var(--olive) url(assets/leaf-pattern-light.svg) 0 0 / 480px 480px; color: var(--on-dark); }
+.band-olive { background: linear-gradient(90deg, transparent var(--side), var(--olive) calc(var(--side) + 40px), var(--olive) calc(100% - var(--side) - 40px), transparent calc(100% - var(--side))), url(assets/leaf-pattern-light.svg) 0 0 / 480px 480px, var(--olive); color: var(--on-dark); }
 .band-olive .eyebrow { color: #FBE2D5; }
 .timeline { position: relative; }
 .timeline > li { position: relative; display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 56px; padding: 0 0 52px; }
@@ -258,7 +259,7 @@ body.modal-open { overflow: hidden; }
 .certs small { display: block; font-size: 13px; color: var(--muted); }
 
 /* How I work */
-.band-blush { background: var(--blush) url(assets/leaf-pattern.svg) 0 0 / 480px 480px; }
+.band-blush { background: linear-gradient(90deg, transparent var(--side), var(--blush) calc(var(--side) + 40px), var(--blush) calc(100% - var(--side) - 40px), transparent calc(100% - var(--side))), url(assets/leaf-pattern.svg) 0 0 / 480px 480px, var(--blush); }
 .process { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
 .process::before { content: ""; position: absolute; left: 12%; right: 12%; top: 36px; border-top: 1.5px dashed var(--terra-2); opacity: .6; }
 .process li { position: relative; text-align: center; }
@@ -271,7 +272,7 @@ body.modal-open { overflow: hidden; }
 
 /* Contact */
 .contact { position: relative; padding: 110px 0 0; overflow: hidden; }
-.cta { position: relative; overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; background: var(--olive); color: var(--on-dark); border-radius: 28px; padding: 64px 64px; background-image: url(assets/leaf-pattern-light.svg); background-size: 480px 480px; }
+.cta { position: relative; overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; background: var(--olive); color: var(--on-dark); border-radius: 28px; padding: 64px 64px; }
 .cta .eyebrow { color: #FBE2D5; }
 .cta h2 { margin-top: 16px; font: 500 clamp(40px, 4.8vw, 64px)/1 var(--serif); text-transform: uppercase; color: #FFF8F2; }
 .cta-copy p:last-child { margin-top: 18px; font-size: 18px; color: var(--on-dark-2); max-width: 32ch; }
@@ -309,6 +310,12 @@ body.modal-open { overflow: hidden; }
 .js-reveal .reveal.in { opacity: 1; transform: none; }
 
 /* Responsive */
+@media (max-width: 1360px) {
+  body { background: var(--cream); }
+  .band-olive { background: var(--olive); }
+  .band-blush { background: var(--blush); }
+}
+
 @media (max-width: 1320px) {
 }
 
