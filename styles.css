@@ -129,8 +129,8 @@ ul, ol { padding: 0; list-style: none; }
 .seal { position: absolute; left: 0; bottom: 70px; width: 124px; height: 124px; border-radius: 50%; background: var(--terra); color: #FFF8F2; display: grid; place-items: center; box-shadow: 0 16px 30px -14px rgba(182, 95, 62, .8); }
 .seal > svg { position: absolute; inset: 0; width: 100%; height: 100%; animation: spin 26s linear infinite; }
 .seal text { font: 600 8.6px var(--sans); letter-spacing: .2em; fill: currentColor; }
-.seal span { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; border: 1px solid rgba(255, 248, 242, .6); }
-.seal span svg { width: 20px; height: 20px; }
+.seal span { position: relative; display: grid; place-items: center; width: 68px; height: 68px; border-radius: 50%; border: 1px solid rgba(255, 248, 242, .6); }
+.seal span img { width: 54px; height: auto; transform: translateX(1.5px); }
 @keyframes spin { to { transform: rotate(360deg); } }
 .based { position: absolute; right: 0; bottom: -6px; text-align: right; font: 400 19px/1.2 var(--serif); color: var(--terra); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
 .based span { width: 100%; font: 600 11px var(--sans); letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
@@ -337,6 +337,8 @@ body.modal-open { overflow: hidden; }
   .hero-art { order: -1; justify-self: center; width: min(360px, 100%); padding-left: 28px; }
   .arch-bg { right: -20px; }
   .seal { width: 104px; height: 104px; bottom: 60px; }
+  .seal span { width: 56px; height: 56px; }
+  .seal span img { width: 45px; }
   .seal text { font-size: 8.6px; letter-spacing: .16em; }
   .stats dl { grid-template-columns: repeat(2, 1fr); row-gap: 28px; }
   .stats dl > div:nth-child(3) { border-left: 0; }

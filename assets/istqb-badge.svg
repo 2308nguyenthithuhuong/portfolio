@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 172" fill="none">
+  <path fill="#FDE4D7" d="M72 63C103 23 152 4 226 0C166 14 126 34 95 63Z"/>
+  <path fill="#FDE4D7" d="M45 126H54C48 142 44 155 41 168C42 152 43.5 138 45 126Z"/>
+  <text x="0" y="114" fill="#FFF8F2" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="56" letter-spacing="1.5" textLength="176" lengthAdjust="spacingAndGlyphs">ISTQB</text>
+  <text x="178" y="88" fill="#FFF8F2" font-family="Arial, sans-serif" font-weight="600" font-size="16">®</text>
+  <text x="68" y="142" fill="#FFF8F2" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-weight="600" font-size="18.5">Certified Tester</text>
+  <text x="68" y="162" fill="#FFF8F2" font-family="'Segoe UI', -apple-system, Arial, sans-serif" font-weight="600" font-size="18.5">Foundation Level</text>
+</svg>
