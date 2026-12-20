@@ -135,7 +135,7 @@ ul, ol { padding: 0; list-style: none; }
 .stats dl > div + div { border-left: 1px solid rgba(250, 245, 238, .26); }
 .stat-ic { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: rgba(250, 245, 238, .16); color: #FBE2D5; margin-bottom: 14px; }
 .stat-ic svg { width: 24px; height: 24px; }
-.stats dt { font: 500 clamp(40px, 4.4vw, 56px)/1 var(--serif); color: #FFF8F2; }
+.stats dt { font: 500 clamp(40px, 4.4vw, 56px)/1 var(--serif); color: #FFF8F2; font-variant-numeric: tabular-nums lining-nums; }
 .stats dd { margin-top: 8px; font: 600 12px var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--on-dark-2); }
 .stats-note { margin-top: 14px; text-align: center; font-size: 13px; color: var(--muted); }
 
@@ -234,6 +234,16 @@ body.modal-open { overflow: hidden; }
 .role ul { margin-top: 14px; display: grid; gap: 8px; max-width: 68ch; }
 .role li { position: relative; padding-left: 22px; color: var(--on-dark); font-size: 15.5px; }
 .role li::before { content: ""; position: absolute; left: 2px; top: .7em; width: 8px; height: 1px; background: var(--terra-2); }
+
+/* Company logo marquee */
+.logos-band { background: var(--cream-2); padding: 44px 0; overflow: hidden; }
+.logo-marquee { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); }
+.logo-track { display: flex; width: max-content; animation: logo-marquee 36s linear infinite; }
+.logo-marquee:hover .logo-track { animation-play-state: paused; }
+.logo-half { display: flex; align-items: center; gap: 24px; padding-right: 24px; }
+.logo-card { display: grid; place-items: center; flex: none; width: 216px; height: 86px; padding: 16px 26px; background: #FFFFFF; border-radius: 14px; box-shadow: 0 8px 22px -14px rgba(46, 36, 32, .22); }
+.logo-card img { max-width: 100%; max-height: 40px; width: auto; height: auto; object-fit: contain; }
+@keyframes logo-marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
 /* Skills */
 .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -380,12 +390,20 @@ body.modal-open { overflow: hidden; }
   .own-grid, .skills, .contact-list { grid-template-columns: 1fr; }
   .process { grid-template-columns: 1fr; }
   .cta { padding: 40px 24px; border-radius: 22px; }
+  .logos-band { padding: 32px 0; }
+  .logo-half { gap: 16px; padding-right: 16px; }
+  .logo-card { width: 172px; height: 70px; padding: 14px 20px; border-radius: 12px; }
+  .logo-card img { max-height: 32px; }
   .foot { flex-direction: column; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
+  .logo-marquee { -webkit-mask-image: none; mask-image: none; }
+  .logo-track { width: 100%; justify-content: center; }
+  .logo-half { flex-wrap: wrap; justify-content: center; padding-right: 0; }
+  .logo-half[aria-hidden="true"], .logo-card[aria-hidden="true"] { display: none; }
 }
 
 /* Bug hunt (bugs.js) */
