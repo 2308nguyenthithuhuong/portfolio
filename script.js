@@ -83,3 +83,29 @@ if (modal && typeof modal.showModal === 'function') {
     if (opener) opener.focus();
   });
 }
+
+// Stats: count up from 0 to each number the first time the band comes into view.
+(() => {
+  const nums = [...document.querySelectorAll('.stats dt')];
+  if (!nums.length || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const targets = nums.map((dt) => parseInt(dt.textContent.replace(/\D/g, ''), 10) || 0);
+  nums.forEach((dt) => { dt.textContent = '0'; });
+  const easeOut = (t) => 1 - Math.pow(1 - t, 3);
+  const run = () => {
+    const start = performance.now();
+    const step = (now) => {
+      let done = true;
+      nums.forEach((dt, i) => {
+        const t = Math.min(1, Math.max(0, (now - start - i * 120) / 1600));  // small stagger, 1.6 s each
+        dt.textContent = String(Math.round(easeOut(t) * targets[i]));
+        if (t < 1) done = false;
+      });
+      if (!done) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  const io = new IntersectionObserver((entries) => {
+    if (entries.some((e) => e.isIntersecting)) { io.disconnect(); run(); }
+  }, { threshold: 0.4 });
+  io.observe(document.querySelector('.stats'));
+})();
